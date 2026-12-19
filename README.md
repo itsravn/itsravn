@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Bora, software developer" />
+  <img src="assets/header.svg" width="100%" alt="ravn, software developer" />
 </p>
 
 <img src="assets/section-about.svg" width="100%" alt="About" />
@@ -33,10 +33,6 @@ I build software that is fast, lightweight and respectful of the people using it
 <br />
 
 <img src="assets/section-activity.svg" width="100%" alt="Activity" />
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=itsravn&hide_border=true&background=0D1117&stroke=30363D&ring=00E5FF&fire=7C5CFF&currStreakNum=FFFFFF&currStreakLabel=00E5FF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E" width="100%" alt="GitHub streak" />
-</p>
 
 <p align="center">
   <picture>

@@ -86,9 +86,9 @@
 
     <!-- name with glitch layers -->
     <g class="sans" font-size="92" font-weight="800" letter-spacing="10">
-      <text class="glitch-c" x="56" y="152" fill="#00E5FF">BORA</text>
-      <text class="glitch-m" x="56" y="152" fill="#FF3D9A">BORA</text>
-      <text x="56" y="152" fill="url(#title)">BORA</text>
+      <text class="glitch-c" x="56" y="152" fill="#00E5FF">RAVN</text>
+      <text class="glitch-m" x="56" y="152" fill="#FF3D9A">RAVN</text>
+      <text x="56" y="152" fill="url(#title)">RAVN</text>
     </g>
 
     <rect x="60" y="174" width="360" height="2" fill="url(#line)"/>
