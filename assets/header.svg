@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" fill="none">
+  <defs>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#9BF6FF"/>
+      <stop offset="1" stop-color="#B9A8FF"/>
+    </linearGradient>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D1117" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00E5FF"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="300" rx="18"/></clipPath>
+    <clipPath id="type"><rect x="0" y="0" width="0" height="300"><animate attributeName="width" values="0;1000;1000;0;0" keyTimes="0;0.25;0.8;0.95;1" dur="4s" repeatCount="indefinite"/></rect></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <style>
+    .blob-a { animation: driftA 14s ease-in-out infinite alternate; }
+    .blob-b { animation: driftB 18s ease-in-out infinite alternate; }
+    .grid { animation: grid 2.4s linear infinite; }
+    .glitch-c { animation: glitchC 5s steps(1) infinite; }
+    .glitch-m { animation: glitchM 5s steps(1) infinite; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .scan { animation: scan 6s linear infinite; }
+    .l1 { animation: cycle 12s infinite; }
+    .l2 { animation: cycle 12s infinite 4s; opacity: 0; }
+    .l3 { animation: cycle 12s infinite 8s; opacity: 0; }
+    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'SFMono-Regular',Menlo,monospace; }
+    .sans { font-family: 'Segoe UI',Inter,'Helvetica Neue',Ubuntu,Arial,sans-serif; }
+    @keyframes driftA { from { transform: translate(0px,0px); } to { transform: translate(220px,40px); } }
+    @keyframes driftB { from { transform: translate(0px,0px); } to { transform: translate(-260px,-30px); } }
+    @keyframes grid { from { transform: translateY(0px); } to { transform: translateY(24px); } }
+    @keyframes glitchC { 0%,100% { transform: translate(0,0); opacity: 0; } 88% { transform: translate(-4px,1px); opacity: .8; } 90% { transform: translate(3px,-1px); opacity: .8; } 92% { opacity: 0; } }
+    @keyframes glitchM { 0%,100% { transform: translate(0,0); opacity: 0; } 88% { transform: translate(4px,-1px); opacity: .8; } 90% { transform: translate(-3px,1px); opacity: .8; } 92% { opacity: 0; } }
+    @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(320px); } }
+    @keyframes cycle { 0% { opacity: 0; } 3%,30% { opacity: 1; } 33.3%,100% { opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="300" fill="#0D1117"/>
+    <rect width="1000" height="300" fill="url(#dots)"/>
+    <ellipse class="blob-a" cx="250" cy="110" rx="320" ry="190" fill="url(#glowA)" opacity="0.55"/>
+    <ellipse class="blob-b" cx="800" cy="190" rx="340" ry="200" fill="url(#glowB)" opacity="0.6"/>
+
+    <!-- perspective grid -->
+    <g opacity="0.35" stroke="#00E5FF" stroke-width="1">
+      <g class="grid">
+        <line x1="0" y1="206" x2="1000" y2="206"/>
+        <line x1="0" y1="226" x2="1000" y2="226"/>
+        <line x1="0" y1="250" x2="1000" y2="250"/>
+        <line x1="0" y1="278" x2="1000" y2="278"/>
+        <line x1="0" y1="310" x2="1000" y2="310"/>
+      </g>
+      <line x1="500" y1="190" x2="-500" y2="300"/>
+      <line x1="500" y1="190" x2="-150" y2="300"/>
+      <line x1="500" y1="190" x2="150" y2="300"/>
+      <line x1="500" y1="190" x2="350" y2="300"/>
+      <line x1="500" y1="190" x2="500" y2="300"/>
+      <line x1="500" y1="190" x2="650" y2="300"/>
+      <line x1="500" y1="190" x2="850" y2="300"/>
+      <line x1="500" y1="190" x2="1150" y2="300"/>
+      <line x1="500" y1="190" x2="1500" y2="300"/>
+    </g>
+    <rect y="0" width="1000" height="300" fill="url(#gridFade)"/>
+
+    <!-- scanline -->
+    <rect class="scan" x="0" y="0" width="1000" height="2" fill="#00E5FF" opacity="0.08"/>
+
+    <!-- terminal tag -->
+    <text x="60" y="62" class="mono" font-size="14" fill="#00E5FF" letter-spacing="2" opacity="0.85">~/itsravn $ whoami</text>
+
+    <!-- name with glitch layers -->
+    <g class="sans" font-size="92" font-weight="800" letter-spacing="10">
+      <text class="glitch-c" x="56" y="152" fill="#00E5FF">BORA</text>
+      <text class="glitch-m" x="56" y="152" fill="#FF3D9A">BORA</text>
+      <text x="56" y="152" fill="url(#title)">BORA</text>
+    </g>
+
+    <rect x="60" y="174" width="360" height="2" fill="url(#line)"/>
+
+    <!-- rotating role lines -->
+    <g class="mono" font-size="20" fill="#C9D1D9">
+      <g class="l1"><text x="60" y="212" clip-path="url(#type)">Software developer. Native Windows apps in C# / .NET</text></g>
+      <g class="l2"><text x="60" y="212" clip-path="url(#type)">Fast, offline-first web apps</text></g>
+      <g class="l3"><text x="60" y="212" clip-path="url(#type)">FiveM scripting in Lua. Local-first, no telemetry</text></g>
+    </g>
+    <rect class="cursor" x="60" y="226" width="12" height="3" fill="#00E5FF"/>
+
+    <!-- right side status block -->
+    <g class="mono" font-size="12" letter-spacing="1.5">
+      <rect x="730" y="40" width="230" height="96" rx="10" fill="#0D1117" fill-opacity="0.55" stroke="#00E5FF" stroke-opacity="0.35"/>
+      <circle cx="752" cy="62" r="4" fill="#2EE6A6"><animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <text x="764" y="66" fill="#2EE6A6">ONLINE</text>
+      <text x="748" y="92" fill="#8B949E">STACK</text>
+      <text x="812" y="92" fill="#E6EDF3">C# · JS · LUA</text>
+      <text x="748" y="116" fill="#8B949E">FOCUS</text>
+      <text x="812" y="116" fill="#E6EDF3">PERF · UX</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="999" height="299" rx="18" stroke="#00E5FF" stroke-opacity="0.25"/>
+  </g>
+</svg>
