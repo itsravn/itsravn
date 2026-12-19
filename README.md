@@ -1,29 +1,42 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Bora+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%8E%AE;FiveM+Scripting+Expert+%E2%9A%A1" alt="Typing SVG" />
-</h1>
-
-I'm a **Full-Stack Developer** and **System Architect** passionate about **high-performance gaming infrastructure**, **concurrency models**, and **immersive interactive experiences**.  
-
----
-### Languages & Core Tech
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-
-### Platforms & APIs 🎮
-![Spigot / Paper](https://img.shields.io/badge/Spigot_%2F_Paper-F08080?style=for-the-badge&logo=spigot&logoColor=white)
-![FiveM API](https://img.shields.io/badge/FiveM_Lua-FF8C00?style=for-the-badge&logo=fivem&logoColor=white)
-![Netty](https://img.shields.io/badge/Netty_Networking-121212?style=for-the-badge&logo=internetexplorer&logoColor=cyan)
-
----
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsravn&theme=tokyonight&hide_border=true" height="160" />
+  <img src="assets/header.svg" width="100%" alt="ravn, software developer" />
 </p>
 
----
+<img src="assets/section-about.svg" width="100%" alt="About" />
+
+I build software that is fast, lightweight and respectful of the people using it: native Windows tools that stay out of your way, web apps that keep working offline, and gameplay scripts for FiveM. I care about small footprints, clean interfaces and keeping user data on the user's machine.
+
+<br />
+
+<img src="assets/section-projects.svg" width="100%" alt="Featured projects" />
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=itsravn&color=00E5FF&style=for-the-badge&label=Profile+Views" />
+  <a href="https://github.com/itsravn/vigilo"><img src="assets/card-vigilo.svg" width="49%" alt="Vigilo" /></a>
+  <a href="https://github.com/itsravn/Rootout-Uninstaller"><img src="assets/card-rootout.svg" width="49%" alt="Rootout Uninstaller" /></a>
+  <a href="https://itsravn.github.io/mycalorie"><img src="assets/card-mycalorie.svg" width="49%" alt="MyCalorie" /></a>
+  <a href="https://github.com/itsravn/zurbot-website"><img src="assets/card-zurbot.svg" width="49%" alt="ZurBot Website" /></a>
+</p>
+
+<br />
+
+<img src="assets/section-stack.svg" width="100%" alt="Tech stack" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,js,html,css,py,flask,lua,sqlite,powershell&theme=dark&perline=10" alt="C#, .NET, JavaScript, HTML, CSS, Python, Flask, Lua, SQLite, PowerShell" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/FiveM-0D1117?style=for-the-badge&logo=fivem&logoColor=F40552" alt="FiveM" />
+  <img src="https://img.shields.io/badge/WPF-0D1117?style=for-the-badge&logo=dotnet&logoColor=00E5FF" alt="WPF" />
+  <img src="https://img.shields.io/badge/WinUI_3-0D1117?style=for-the-badge&logo=dotnet&logoColor=7C5CFF" alt="WinUI 3" />
+  <img src="https://img.shields.io/badge/PWA-0D1117?style=for-the-badge&logo=pwa&logoColor=FFB547" alt="PWA" />
+</p>
+
+<br />
+
+<img src="assets/section-activity.svg" width="100%" alt="Activity" />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsravn/itsravn/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/itsravn/itsravn/output/github-snake.svg" width="100%" alt="Contribution snake" />
+  </picture>
 </p>
